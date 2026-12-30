@@ -1,4 +1,4 @@
-# Adventskalenderberater
+# Schenkberater
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Adventskalenderberater is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://schenkberater.de/
+Schenkberater (schenkberater.de) is a German-language gift recommendation service run by Sebastian Behnen in Bremen, Germany. It suggests gifts and calendars based on age, interests, relationship, occasion and budget in EUR, with no account, no AI advice and no user tracking, and links out to partner retailers through labelled affiliate links. Besides the central gift advisor it runs themed advisors (Adventskalenderberater for advent calendars, Kalenderberater, Geburtstagsberater, Valentinsberater, Weihnachtsberater), and publishes agent access through an llms.txt index, an OpenAPI description of its JSON recommendation endpoints, and keyless Streamable HTTP MCP servers.
+
+**Areas:** Company · Gift Recommendations · E-Commerce · Affiliate Marketing · Consumer · Germany · MCP · Advent Calendars
+
+## Schenkberater on APIs.io
+
+Everything profiled for Schenkberater is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/schenkberater-de/](https://apis.io/providers/schenkberater-de/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Schenkberater Adventskalender API](https://apis.io/apis/schenkberater-de/schenkberater-de-adventskalender-api/) — The Adventskalender API from Schenkberater, for adventskalender.
+- [Schenkberater Empfehlungen.json API](https://apis.io/apis/schenkberater-de/schenkberater-de-empfehlungen-json-api/) — The Empfehlungen.json API from Schenkberater, for empfehlungen.json.
+- [Schenkberater Geburtstag API](https://apis.io/apis/schenkberater-de/schenkberater-de-geburtstag-api/) — The Geburtstag API from Schenkberater, for geburtstag.
+- [Schenkberater Ideen API](https://apis.io/apis/schenkberater-de/schenkberater-de-ideen-api/) — The Ideen API from Schenkberater, for ideen.
+- [Schenkberater Kalender API](https://apis.io/apis/schenkberater-de/schenkberater-de-kalender-api/) — The Kalender API from Schenkberater, for kalender.
+- [Schenkberater Ratgeber API](https://apis.io/apis/schenkberater-de/schenkberater-de-ratgeber-api/) — The Ratgeber API from Schenkberater, for ratgeber.
+- [Schenkberater Schenkberater API](https://apis.io/apis/schenkberater-de/schenkberater-de-schenkberater-api/) — The Schenkberater API from Schenkberater, for schenkberater.
+- [Schenkberater Valentinstag API](https://apis.io/apis/schenkberater-de/schenkberater-de-valentinstag-api/) — The Valentinstag API from Schenkberater, for valentinstag.
+- [Schenkberater Weihnachten API](https://apis.io/apis/schenkberater-de/schenkberater-de-weihnachten-api/) — The Weihnachten API from Schenkberater, for weihnachten.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Schenkberater Agentic Access](https://apis.io/agentic-access/schenkberater-de/schenkberater-de-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Schenkberater Openapi Overlay](https://apis.io/overlays/schenkberater-de/schenkberater-de-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Schenkberater API Rules](https://apis.io/rules/schenkberater-de/schenkberater-de-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Schenkberater Authentication](https://apis.io/security/schenkberater-de/schenkberater-de-authentication/)
+- [Schenkberater Domain Security](https://apis.io/security/schenkberater-de/schenkberater-de-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Schenkberater Plans Pricing](https://apis.io/plans/schenkberater-de/schenkberater-de-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Schenkberater Rate Limits](https://apis.io/rate-limits/schenkberater-de/schenkberater-de-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://schenkberater.de/)
+- [Documentation](https://schenkberater.de/schnittstellen)
+- [Support](https://schenkberater.de/support)
+- [Terms of service](https://schenkberater.de/nutzungsbedingungen)
+- [Privacy policy](https://schenkberater.de/datenschutz)
+
+## API Evangelist rating
+
+**Kin Score 37.0** — thin · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 43.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 31.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 40.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | open |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/schenkberater-de/](https://apis.io/providers/schenkberater-de/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Schenkberater: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/schenkberater-de/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
